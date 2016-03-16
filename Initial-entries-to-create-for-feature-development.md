@@ -7,3 +7,24 @@ Issues:
 - Metro Manila 'worst traffic on Earth'
 - Philippines ranks 21st of 22 Asian countries in Internet speed
 - INC abduction
+
+Top 10 best and worst
+- Mayors
+- Governors
+- Congressmen
+- Senators
+- Police Officers
+- Teachers
+- Presidential Candidates
+- Cities
+- Provinces
+- Departments
+- Judges
+- Businesses
+- Media Personalities
+- Artists/Actors
+- Charities
+
+Events
+Achievements
+Tourist Places
