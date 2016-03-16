@@ -24,6 +24,7 @@ Top 10 best and worst
 - Media Personalities
 - Artists/Actors
 - Charities
+- Inventions/Innovations/Solutions
 
 Events
 Achievements
