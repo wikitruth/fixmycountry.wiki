@@ -16,7 +16,7 @@ Person
 - Doctor
 - Comedian
 
-Group
+Group/Institution/Organization/Government
 - Company
 - Department (Government)
 - City
